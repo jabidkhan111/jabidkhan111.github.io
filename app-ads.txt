@@ -1,5 +1,6 @@
 inmobi.com, 9831e0061f13452a846ca94664f47e1b, DIRECT, 83e75a7ae333ca9d
 applovin.com, c69c0d66c4ec6aa3563da3ab9746b725, DIRECT
+facebook.com, 251093553465321, DIRECT, c3e20eee3f780d68
 mintegral.com, 10003, RESELLER
 thunder-monetize.com, 3905806597, RESELLER
 blis.com, 33, RESELLER, 61453ae19a4b73f4
