@@ -18,6 +18,22 @@
     h1 { font-size: 2rem; margin-bottom: 0.25em; }
     h2 { font-size: 1.2rem; margin-top: 1.8em; }
     a { color: #0b6b5e; }
+    .apps { display: grid; gap: 14px; margin-top: 12px; }
+    .app {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px;
+      background: #fff;
+      border: 1px solid #dde5e3;
+      border-radius: 14px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .app img { width: 56px; height: 56px; border-radius: 12px; object-fit: cover; }
+    .app strong { display: block; }
+    .app span { font-size: 0.9rem; color: #555; }
+    .all { display: inline-block; margin-top: 14px; }
     footer { margin-top: 3em; font-size: 0.9rem; color: #555; }
   </style>
 </head>
@@ -30,17 +46,39 @@
   <p>Jubaid Alvi (JK Surajpuriya) is a sole proprietorship that designs, develops and publishes Android applications.</p>
 
   <h2>Our Apps</h2>
-  <ul>
-    <li><a href="https://play.google.com/store/apps/dev?id=YOUR_DEVELOPER_ID">View all apps on Google Play</a></li>
-  </ul>
+  <div class="apps">
+
+    <a class="app" href="https://play.google.com/store/apps/details?id=com.jksurajpuriya.audiomanager">
+      <img src="audio_manager_logo.jpg" alt="Audio Manager logo">
+      <div>
+        <strong>Audio Manager</strong>
+        <span>Get it on Google Play</span>
+      </div>
+    </a>
+
+    <a class="app" href="https://play.google.com/store/apps/details?id=com.jksurajpuriya.hidvanta">
+      <img src="hidvanta_logo.png" alt="HidVanta logo">
+      <div>
+        <strong>HidVanta</strong>
+        <span>Get it on Google Play</span>
+      </div>
+    </a>
+
+    <a class="app" href="https://play.google.com/store/apps/details?id=com.jksurajpuriya.perfectweb">
+      <img src="perfectweb_logo.jpeg" alt="Perfect Web logo">
+      <div>
+        <strong>Perfect Web</strong>
+        <span>Get it on Google Play</span>
+      </div>
+    </a>
+
+  </div>
+  <a class="all" href="https://play.google.com/store/apps/developer?id=Jk+Surajpuriya">View all apps on Google Play</a>
 
   <h2>Contact</h2>
   <p>
     Jubaid Alvi<br>
-    Surajpur, Lalhnavali Road,<br>
-    Greater Noida, Gautam Buddha Nagar,<br>
-    Uttar Pradesh, India - 201306<br>
-    Phone: <a href="tel:+919953410963">+91 9953410963</a><br>
+    Greater Noida, Uttar Pradesh, India<br>
     Email: <a href="mailto:jubaidalvi12@gmail.com">jubaidalvi12@gmail.com</a>
   </p>
 
